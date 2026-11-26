@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="title">
+  <title id="title">Pastel de zanahoria de prueba con crema rosa</title>
+  <defs>
+    <radialGradient id="fondo" cx="45%" cy="35%" r="80%">
+      <stop stop-color="#fff8ec"/>
+      <stop offset="1" stop-color="#e9d0c3"/>
+    </radialGradient>
+    <linearGradient id="pastel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d99356"/>
+      <stop offset=".48" stop-color="#f3d3a6"/>
+      <stop offset=".52" stop-color="#a96340"/>
+      <stop offset="1" stop-color="#d38c52"/>
+    </linearGradient>
+    <linearGradient id="crema" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#fffef8"/>
+      <stop offset="1" stop-color="#efc7c0"/>
+    </linearGradient>
+    <filter id="sombra" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#725548" flood-opacity=".25"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="1000" rx="52" fill="url(#fondo)"/>
+  <circle cx="500" cy="430" r="350" fill="#f7e9dc" opacity=".7"/>
+  <path d="M0 750c206-45 408 21 596-4 172-23 282-17 404 11v243H0z" fill="#b98c76"/>
+  <path d="M0 804c195-31 335 13 520-2 188-15 313-23 480 8" fill="none" stroke="#ead0bc" stroke-width="8" opacity=".5"/>
+  <g filter="url(#sombra)">
+    <ellipse cx="500" cy="751" rx="322" ry="52" fill="#f9f0e2"/>
+    <path d="M222 715h556l-41 44H263z" fill="#fff8ed"/>
+    <ellipse cx="500" cy="710" rx="246" ry="39" fill="#fff9ef"/>
+    <path d="M285 480h430l-47 226H332z" fill="url(#pastel)"/>
+    <ellipse cx="500" cy="482" rx="215" ry="50" fill="#efc895"/>
+    <path d="M294 523c62 30 109 14 170-2 58-15 113 25 173 7 25-8 44-13 70-2l-12 42c-42 17-77-5-121 8-57 17-112-15-170 0-40 10-75 22-120 0z" fill="#fff4df"/>
+    <path d="M310 612c65 23 110 9 168-4 59-13 105 24 164 7 27-8 45-11 70-2l-9 40c-41 15-78-5-119 7-57 16-113-13-169 0-39 9-73 18-117 1z" fill="#fff2dc"/>
+    <path d="M323 687c54 18 99 6 153-5 55-12 106 18 159 6 26-6 48-8 69 0l-4 21H332z" fill="#f5dbb8"/>
+    <path d="M284 483c8-58 56-96 106-79 17-58 85-79 128-34 47-8 78 31 59 69-17 34-65 38-108 28-61-14-103 22-153 34-18 4-31-1-32-18z" fill="url(#crema)"/>
+    <path d="M397 430c7-41 40-63 73-47 12-43 64-55 91-20 25 33 8 63-28 71-44 10-74 29-110 25-19-2-30-12-26-29z" fill="#fffdf7"/>
+    <path d="M449 378c6-34 32-52 59-39 9-36 52-43 71-15 18 28 4 52-27 59-34 8-59 25-86 22-16-2-22-12-17-27z" fill="#fffaf0"/>
+    <circle cx="426" cy="494" r="15" fill="#d98f8b"/>
+    <circle cx="503" cy="490" r="13" fill="#e8b291"/>
+    <circle cx="575" cy="496" r="14" fill="#d98f8b"/>
+    <path d="M423 485c-3-19 4-30 21-38M501 481c-1-19 7-30 23-37M573 488c-3-17 4-27 19-34" fill="none" stroke="#758568" stroke-width="7" stroke-linecap="round"/>
+    <path d="M434 454l10-17 10 17zM512 450l10-17 10 17zM583 457l9-15 10 15z" fill="#718361"/>
+    <path d="M500 335c-10-28-3-49 19-64 25 22 26 43 3 67M470 349c-27-13-37-34-29-63 34 1 51 18 48 52M527 351c13-27 34-36 63-27-2 32-20 49-54 47" fill="#83a06f"/>
+  </g>
+  <g fill="#e2a2a0" opacity=".9">
+    <circle cx="153" cy="363" r="11"/>
+    <circle cx="835" cy="352" r="11"/>
+    <circle cx="183" cy="438" r="7"/>
+    <circle cx="808" cy="440" r="7"/>
+  </g>
+</svg>
