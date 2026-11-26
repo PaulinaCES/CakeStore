@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Portada de referencia">
+<defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A66D69"/><stop offset="1" stop-color="#70483D"/></linearGradient></defs>
+<rect width="1200" height="400" fill="url(#pg)"/>
+<circle cx="980" cy="80" r="220" fill="#FFFFFF" opacity="0.08"/>
+<circle cx="200" cy="360" r="180" fill="#FFFFFF" opacity="0.08"/>
+
+    <g opacity="0.5" fill="#FFFFFF">
+      <path d="M120 300h90v-70a22 22 0 0 0-22-22h-46a22 22 0 0 0-22 22z"/>
+      <path d="M136 208a42 26 0 0 1 58 0z"/>
+      <rect x="162" y="150" width="7" height="26" rx="3"/>
+    </g>
+    <g opacity="0.4" fill="#FFFFFF">
+      <path d="M300 300h74v-56a18 18 0 0 0-18-18h-38a18 18 0 0 0-18 18z"/>
+      <circle cx="337" cy="204" r="22"/>
+    </g>
+    <g opacity="0.3" fill="#FFFFFF">
+      <path d="M470 300h96v-46a20 20 0 0 0-20-20h-56a20 20 0 0 0-20 20z"/>
+      <path d="M487 234a41 24 0 0 1 62 0z"/>
+    </g>
+<text x="70" y="150" font-family="Georgia, serif" font-size="54" fill="#F8F3EA">CakeStore</text>
+<text x="72" y="196" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#F8F3EA" opacity="0.85" letter-spacing="6">IMAGEN DE REFERENCIA</text>
+</svg>
